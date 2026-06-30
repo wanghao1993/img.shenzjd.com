@@ -11,7 +11,7 @@
   "watermarkSize": 24,
   "watermarkPosition": "bottom-right",
   "theme": "system",
-  "cdn": "jsdmirror",
+  "cdn": "github",
   "useRaw": true,
   "copyFormat": "url",
   "autoCopyAfterUpload": true,
